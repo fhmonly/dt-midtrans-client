@@ -597,14 +597,16 @@ declare module "midtrans-client" {
     // SnapBi specific methods would go here
   }
 
-  const MidtransClient: {
-    CoreApi: typeof CoreApi;
-    Iris: typeof Iris;
-    MidtransError: typeof MidtransError;
-    Snap: typeof Snap;
-    SnapBi: typeof SnapBi;
-    SnapBiConfig: typeof SnapBiConfig;
-  };
+  // const MidtransClient: {
+  //   CoreApi: typeof CoreApi;
+  //   Iris: typeof Iris;
+  //   MidtransError: typeof MidtransError;
+  //   Snap: typeof Snap;
+  //   SnapBi: typeof SnapBi;
+  //   SnapBiConfig: typeof SnapBiConfig;
+  // };
 
-  export = MidtransClient;
+  // export = MidtransClient;
+
+  export { CoreApi, Iris, MidtransError, Snap, SnapBi, SnapBiConfig };
 }

@@ -1,6 +1,6 @@
 import MidtransClient from "midtrans-client";
 
-const snap = new MidtransClient.Snap({
+const snap: MidtransClient.Snap = new MidtransClient.Snap({
   isProduction: false,
   serverKey: "YOUR_SERVER_KEY",
   clientKey: "YOUR_CLIENT_KEY",
