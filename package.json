@@ -1,0 +1,17 @@
+{
+    "private": true,
+    "name": "@fhmonly/typed-midtrans-client",
+    "version": "1.4.99999",
+    "projects": [
+        "https://github.com/midtrans/midtrans-nodejs-client"
+    ],
+    "devDependencies": {
+        "@fhmonly/typed-midtrans-client": "workspace:."
+    },
+    "owners": [
+        {
+            "name": "Fahim",
+            "githubUsername": "fhmonly"
+        }
+    ]
+}
