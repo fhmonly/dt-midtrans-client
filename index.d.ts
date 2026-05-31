@@ -118,7 +118,7 @@ declare module "midtrans-client" {
   /**
    * Transaction Status Response
    */
-  interface TransactionStatusResponse {
+  export interface TransactionStatusResponse {
     transaction_id: string;
     order_id: string;
     gross_amount: number;
